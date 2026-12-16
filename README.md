@@ -2,7 +2,7 @@
   <img src="assets/header.svg" width="840" alt="Ahmad Ali Khan. Flutter developer and AI automation developer. I build apps and the AI behind them.">
 </p>
 
-I build **Flutter apps** for phone and web, and the **AI automation** that works behind them.
+Developer with **3+ years of experience**. I build **Flutter apps** for phone and web, and the **AI automation** that works behind them.
 You bring the idea. I turn it into an app people can use, and I let AI do the busy work.
 
 📍 Lahore, Pakistan &nbsp;·&nbsp; 🟢 Open to full-time roles and freelance work &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ahmad-f21/)
